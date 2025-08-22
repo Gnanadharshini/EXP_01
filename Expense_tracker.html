@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Expense Tracker</title>
+</head>
+<body>
+
+  <h1>Expense Tracker</h1>
+
+  <!-- Summary Section -->
+  <div>
+    <p><strong>Income:</strong> ₹0</p>
+    <p><strong>Expense:</strong> ₹0</p>
+    <p><strong>Balance:</strong> ₹0</p>
+  </div>
+
+  <!-- Transaction Form -->
+  <form>
+    <label for="desc">Description:</label><br>
+    <input type="text" id="desc" name="desc"><br><br>
+
+    <label for="amount">Amount:</label><br>
+    <input type="number" id="amount" name="amount"><br><br>
+
+    <label for="type">Type:</label><br>
+    <select id="type" name="type">
+      <option value="income">Income</option>
+      <option value="expense">Expense</option>
+    </select><br><br>
+
+    <input type="submit" value="Add Transaction">
+  </form>
+
+  <!-- Transaction List -->
+  <h2>Transactions</h2>
+  <ul>
+    <li>Salary – ₹5000 (Income)</li>
+    <li>Groceries – ₹1500 (Expense)</li>
+    <li>Freelance – ₹2000 (Income)</li>
+  </ul>
+
+</body>
+</html>
